@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['0', '1', '2', '3', '4']
+
+roboflow:
+  workspace: -k8jsi
+  project: leaf-infiltration-and-hr-lesions
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/-k8jsi/leaf-infiltration-and-hr-lesions/dataset/dataset
